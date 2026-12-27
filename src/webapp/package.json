@@ -28,7 +28,7 @@
 		"autoprefixer": "^10.4.22",
 		"bits-ui": "^2.14.4",
 		"class-validator": "^0.14.2",
-		"dayjs": "^1.11.19",
+		"dayjs": "^1.11.23",
 		"formsnap": "^2.0.1",
 		"joi": "^18.0.1",
 		"postcss": "^8.5.6",
